@@ -1,0 +1,8 @@
+.venv/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.env
+studyflow.db
+studyflow.db-shm
+studyflow.db-wal
